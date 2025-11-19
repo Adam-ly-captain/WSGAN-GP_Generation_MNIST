@@ -1,0 +1,13 @@
+MNIST:
+  dataset_class_name: MNISTDataset
+  loader_class_name: MNISTDataLoader
+  train:
+    num_workers: 4
+  test:
+    num_workers: 4
+  root_data_path: ./data
+  raw_data_path: ./data/MNIST/raw/
+  processed_data_path: ./data/MNIST/processed/
+  feature_dim: 784
+  original_dim: 28
+  num_classes: 10
